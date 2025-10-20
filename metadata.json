@@ -1,0 +1,5 @@
+{
+  "name": "Social Post AI Generator",
+  "description": "An AI-powered application to generate engaging social media posts with images and content, tailored for platforms like Medium, Pinterest, and LinkedIn.",
+  "requestFramePermissions": []
+}
